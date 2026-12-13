@@ -2,7 +2,7 @@
 
 Telar checks how branches interact before a merge. It connects a failing integration test to the changes under review and records the verification run after a repair.
 
-[Explore the example](https://ricardo-lopez-engineering.vercel.app/#telar) · [Application source on GitLab](https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/38375354/showcase) · [Submission text](DEVPOST.md)
+[View the investigation](#follow-the-investigation) · [Application source on GitLab](https://gitlab.com/gitlab-ai-hackathon/transcend-october-2026/38375354/showcase) · [Submission text](DEVPOST.md)
 
 ## Follow the investigation
 
